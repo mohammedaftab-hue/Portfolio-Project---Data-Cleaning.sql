@@ -1,0 +1,75 @@
+Data Cleaning in SQL – Portfolio Project
+📌 Overview
+
+This project demonstrates end-to-end data cleaning techniques using SQL to prepare raw and inconsistent data for analysis. The objective was to improve data quality by handling missing values, removing duplicates, standardizing formats, and correcting data inconsistencies.
+
+🎯 Project Objectives
+Identify and remove duplicate records.
+Handle missing and null values.
+Standardize date and text formats.
+Correct inconsistent categorical values.
+Split and transform columns where necessary.
+Prepare a clean dataset for reporting and analysis.
+🛠 SQL Techniques Used
+SELECT
+UPDATE
+DELETE
+CASE WHEN
+CTE (Common Table Expressions)
+ROW_NUMBER()
+TRIM()
+REPLACE()
+SUBSTRING()
+COALESCE()
+CAST()
+CONVERT()
+🔍 Data Cleaning Process
+1. Inspecting the Dataset
+Reviewed column names and data types.
+Identified missing values and inconsistencies.
+2. Removing Duplicates
+
+Used ROW_NUMBER() to identify duplicate records and retain only unique entries.
+
+3. Handling Missing Values
+Replaced null values where appropriate.
+Standardized incomplete records.
+4. Standardizing Data Formats
+Converted dates into a consistent format.
+Cleaned inconsistent text entries.
+Corrected spelling variations and abbreviations.
+5. Splitting and Transforming Columns
+Separated composite fields into meaningful columns.
+Improved data structure for analysis.
+6. Data Validation
+Verified row counts before and after cleaning.
+Ensured consistency across categorical values.
+📊 Results
+Improved overall data quality.
+Eliminated duplicate records.
+Standardized formats across the dataset.
+Increased reliability for reporting and business analysis.
+💡 Business Impact
+
+Clean and reliable data enables:
+
+Accurate reporting
+Better decision-making
+Improved dashboard performance
+Reduced analytical errors
+🛠 Tools Used
+SQL Server / MySQL
+SQL Queries
+Data Validation Techniques
+📈 Skills Demonstrated
+Data Cleaning
+Data Transformation
+Data Quality Assessment
+SQL Query Optimization
+Problem Solving
+Analytical Thinking
+🚀 Key Learnings
+Importance of data quality in analytics.
+Practical use of window functions for deduplication.
+Techniques for handling real-world messy datasets.
+Building reusable SQL cleaning workflows.
